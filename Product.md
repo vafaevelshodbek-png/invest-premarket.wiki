@@ -1,29 +1,32 @@
 # Продукт и заявка
 
-## Состояние подготовки
+## Текущее состояние
 
-- Команда ещё не выбрала идею.
-- Командных исследований, проверенных оснований выбора и результатов экспериментов пока нет.
-- Ответы формы не подготовлены, заявка не отправлена.
-- Ранее размещённые материалы AI не считаются исследованиями или решениями команды.
+- Идея не выбрана.
+- Командные исследования, подтверждённая ценность и результаты экспериментов отсутствуют.
+- Заявка ещё не подготовлена и не отправлена, первый отбор не пройден.
 
-## Ответы формы
+## Работы, из которых складываются ответы
 
-| Поле | Содержание | Состояние | Задача |
-|---|---|---|---|
-| 1 | Общая формулировка задания | Условие получено, отдельный ответ не указан | [#17](https://github.com/vafaevelshodbek-png/invest-premarket/issues/17) |
-| 2 | Идея и область | Ответ не подготовлен | [#4](https://github.com/vafaevelshodbek-png/invest-premarket/issues/4) |
-| 3 | Основания выбора | Ответ не подготовлен | [#20](https://github.com/vafaevelshodbek-png/invest-premarket/issues/20) |
-| 4 | Основной сценарий | Ответ не подготовлен | [#21](https://github.com/vafaevelshodbek-png/invest-premarket/issues/21) |
-| 5 | Работа AI | Ответ не подготовлен | [#22](https://github.com/vafaevelshodbek-png/invest-premarket/issues/22) |
-| 6 | AI-подходы | Ответ не подготовлен | [#23](https://github.com/vafaevelshodbek-png/invest-premarket/issues/23) |
-| 7 | Технический контур | Ответ не подготовлен | [#24](https://github.com/vafaevelshodbek-png/invest-premarket/issues/24) |
-| 8 | Данные | Ответ не подготовлен | [#3](https://github.com/vafaevelshodbek-png/invest-premarket/issues/3) |
-| 9 | Первый эксперимент | Ответ не подготовлен | [#25](https://github.com/vafaevelshodbek-png/invest-premarket/issues/25) |
-| 10 | Риски | Ответ не подготовлен | [#26](https://github.com/vafaevelshodbek-png/invest-premarket/issues/26) |
-| 11 | Дополнительный материал | Необязательно, решение не принято | [#27](https://github.com/vafaevelshodbek-png/invest-premarket/issues/27) |
-| 12 | Контакты и отправка | Не отправлено | [#5](https://github.com/vafaevelshodbek-png/invest-premarket/issues/5) |
+| Поле | Состояние | Подготовительные результаты |
+|---|---|---|
+| 1. Общая формулировка | Условие получено | [#17](https://github.com/vafaevelshodbek-png/invest-premarket/issues/17) |
+| 2. Идея и область | Ответ не подготовлен | [#29](https://github.com/vafaevelshodbek-png/invest-premarket/issues/29), [#31](https://github.com/vafaevelshodbek-png/invest-premarket/issues/31), [#32](https://github.com/vafaevelshodbek-png/invest-premarket/issues/32), [#33](https://github.com/vafaevelshodbek-png/invest-premarket/issues/33), [#18](https://github.com/vafaevelshodbek-png/invest-premarket/issues/18), [#2](https://github.com/vafaevelshodbek-png/invest-premarket/issues/2), [#4](https://github.com/vafaevelshodbek-png/invest-premarket/issues/4) |
+| 3. Основания выбора | Ответ не подготовлен | [#32](https://github.com/vafaevelshodbek-png/invest-premarket/issues/32), [#20](https://github.com/vafaevelshodbek-png/invest-premarket/issues/20), [#2](https://github.com/vafaevelshodbek-png/invest-premarket/issues/2) |
+| 4. Основной сценарий | Ответ не подготовлен | [#4](https://github.com/vafaevelshodbek-png/invest-premarket/issues/4), [#21](https://github.com/vafaevelshodbek-png/invest-premarket/issues/21), [#34](https://github.com/vafaevelshodbek-png/invest-premarket/issues/34) |
+| 5. Работа AI | Ответ не подготовлен | [#22](https://github.com/vafaevelshodbek-png/invest-premarket/issues/22), [#34](https://github.com/vafaevelshodbek-png/invest-premarket/issues/34) |
+| 6. AI-подходы | Ответ не подготовлен | [#23](https://github.com/vafaevelshodbek-png/invest-premarket/issues/23) |
+| 7. Технический контур | Ответ не подготовлен | [#30](https://github.com/vafaevelshodbek-png/invest-premarket/issues/30), [#24](https://github.com/vafaevelshodbek-png/invest-premarket/issues/24), [#35](https://github.com/vafaevelshodbek-png/invest-premarket/issues/35) |
+| 8. Данные | Ответ не подготовлен | [#19](https://github.com/vafaevelshodbek-png/invest-premarket/issues/19), [#3](https://github.com/vafaevelshodbek-png/invest-premarket/issues/3) |
+| 9. Первый эксперимент | Ответ не подготовлен | [#36](https://github.com/vafaevelshodbek-png/invest-premarket/issues/36), [#25](https://github.com/vafaevelshodbek-png/invest-premarket/issues/25) |
+| 10. Риски | Ответ не подготовлен | [#37](https://github.com/vafaevelshodbek-png/invest-premarket/issues/37), [#35](https://github.com/vafaevelshodbek-png/invest-premarket/issues/35), [#26](https://github.com/vafaevelshodbek-png/invest-premarket/issues/26) |
+| 11. Дополнительная ссылка | Необязательно | [#27](https://github.com/vafaevelshodbek-png/invest-premarket/issues/27) |
+| 12. Контакты и отправка | Не отправлено | [#1](https://github.com/vafaevelshodbek-png/invest-premarket/issues/1), [#5](https://github.com/vafaevelshodbek-png/invest-premarket/issues/5) |
 
-## Допуск
+## Сборка
 
-Первый отбор ещё не пройден, участие в последующих этапах не подтверждено.
+- [Собрать ответы заявки из подготовленных результатов](https://github.com/vafaevelshodbek-png/invest-premarket/issues/38): единый черновик на основе готовых результатов.
+- [Провести перекрёстную проверку готовой заявки](https://github.com/vafaevelshodbek-png/invest-premarket/issues/28): финансовая и техническая проверка.
+- [Проверить контакты и отправить заявку](https://github.com/vafaevelshodbek-png/invest-premarket/issues/5): финальная версия и подтверждение отправки.
+
+Дополнительная ссылка из поля 11 не блокирует сборку, проверку и отправку.

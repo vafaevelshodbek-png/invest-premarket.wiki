@@ -2,33 +2,44 @@
 
 ## Наш этап
 
-- Первый отбор SIGNAL IN, заявку нужно отправить до 11 ноября 2026 года включительно.
-- Идея ещё не выбрана, командных исследований и продуктовых решений пока нет.
-- Ответы не подготовлены, допуск к следующим этапам не получен.
+- Первый отбор SIGNAL IN, заявка до 11 ноября 2026 года включительно.
+- Команда: два участника с бизнес-финансовым профилем и два с ML-техническим.
+- Идея ещё не выбрана, командные исследования и продуктовые решения пока отсутствуют.
+- Подготовлен план работ, ответы и результаты проверок ещё предстоит получить.
 
-## Разделы
+## Работа команды
 
-| Раздел | Что здесь находится |
+- [Можно брать сейчас](https://github.com/users/vafaevelshodbek-png/projects/1/views/1): открытые задачи без незавершённых предшественников.
+- [Доска по статусам](https://github.com/users/vafaevelshodbek-png/projects/1/views/2).
+- [Работа по стримам](https://github.com/users/vafaevelshodbek-png/projects/1/views/6).
+- [Roadmap сроков](https://github.com/users/vafaevelshodbek-png/projects/1/views/3): только даты этапов.
+
+| Стрим | Содержание | Рекомендуемый профиль |
+|---|---|---|
+| Рынок и процессы | Области, роли, задачи, текущие способы и аналоги | Бизнес: рынок |
+| Продукт и ценность | Форматы, кандидаты, ценность и сценарий | Бизнес: продукт, с участием других профилей |
+| Данные и система | Инструменты, данные, схема и стоимость MVP | ML: данные |
+| AI и проверка | Необходимость AI, модели, базовое сравнение и эксперимент | ML: модели |
+| Сборка и подача | Решение команды, риски, ответы, проверка и отправка | Общая работа и капитан |
+
+Пятый стрим объединяет совместные действия, а не предполагает пятого участника. Профиль в карточке помогает распределить работу, персональные назначения пока не сделаны.
+
+## Можно начать параллельно
+
+- [Построить карту областей и процессов инвестиционной деятельности](https://github.com/vafaevelshodbek-png/invest-premarket/issues/29).
+- [Разобрать доступные API, MCP и ограничения среды](https://github.com/vafaevelshodbek-png/invest-premarket/issues/30).
+- [Согласовать участие, распределение работы и контакты](https://github.com/vafaevelshodbek-png/invest-premarket/issues/1).
+- [Уточнить лимиты формы и порядок отправки](https://github.com/vafaevelshodbek-png/invest-premarket/issues/17).
+
+## Разделы Wiki
+
+| Раздел | Содержание |
 |---|---|
-| [Условия хакатона](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Hackathon) | Правила, даты, этапы и все переданные поля первого отбора |
-| [Исследования](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research) | Проведённые проверки и выводы по ним |
-| [Идеи](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Ideas) | Предложения и вопросы, которые нужно проверить |
-| [Продукт и заявка](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Product) | Выбранное решение и текущее состояние ответов |
-| [Встречи и решения](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Meetings) | Итоги обсуждений и подтверждённые решения команды |
-| [Источники](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Sources) | Внешние ссылки по темам |
+| [Условия хакатона](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Hackathon) | Правила, даты, этапы и поля формы |
+| [Исследования](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research) | Выполненные проверки и выводы |
+| [Идеи](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Ideas) | Предложения и непроверенные предположения |
+| [Продукт и заявка](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Product) | Выбранный вариант, состояние ответов и связи с работами |
+| [Встречи и решения](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Meetings) | Итоги обсуждений и подтверждённые решения |
+| [Источники](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Sources) | Внешние материалы по темам |
 | [Материалы команды](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Materials) | Наши документы, файлы и отправленные версии |
-| [Как работаем](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Team-work) | Отдельная инструкция для команды |
-
-## Текущая работа
-
-- [Доска первого отбора](https://github.com/users/vafaevelshodbek-png/projects/1/views/2): только подготовка заявки.
-- [Roadmap](https://github.com/users/vafaevelshodbek-png/projects/1/views/3): сроки этапов без будущих задач разработки.
-- [#17](https://github.com/vafaevelshodbek-png/invest-premarket/issues/17): сверить ограничения полей и порядок отправки.
-- [#1](https://github.com/vafaevelshodbek-png/invest-premarket/issues/1): проверить состав, доступы и контакты.
-- [#18](https://github.com/vafaevelshodbek-png/invest-premarket/issues/18): сформулировать кандидатов для заявки.
-
-## Последовательность
-
-Кандидаты → предварительная проверка → выбор идеи → ответы формы → общая проверка → отправка.
-
-После выбора описание, основания и данные можно готовить параллельно, уточняя сценарий, роль AI, технический контур и эксперимент по зависимостям задач. Поле 11 с дополнительной ссылкой не входит в обязательную цепочку.
+| [Как работаем](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Team-work) | Отдельные правила работы |

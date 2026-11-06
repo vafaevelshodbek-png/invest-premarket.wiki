@@ -2,15 +2,17 @@
 
 ## Рабочее пространство
 
-- [Репозиторий](https://github.com/vafaevelshodbek-png/invest-premarket)
-- [Задачи первого отбора](https://github.com/users/vafaevelshodbek-png/projects/1/views/2)
+- [Можно брать](https://github.com/users/vafaevelshodbek-png/projects/1/views/1)
+- [Работа по стримам](https://github.com/users/vafaevelshodbek-png/projects/1/views/6)
+- [Доска по статусам](https://github.com/users/vafaevelshodbek-png/projects/1/views/2)
 - [Roadmap сроков](https://github.com/users/vafaevelshodbek-png/projects/1/views/3)
+- [Репозиторий](https://github.com/vafaevelshodbek-png/invest-premarket)
 - [Продукт и заявка](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Product)
 
-## Результаты работы
+## Результаты
 
-Подготовленных ответов, схем, расчётов, исследований, прототипов и презентаций команды пока нет.
+Подготовлены план работ и карточки задач. Содержательные исследования, ответы формы, расчёты, схемы и прототипы команда пока не выполнила.
 
 ## Отправленные версии
 
-Заявка ещё не отправлена, подтверждение регистрации отсутствует.
+Заявка не отправлена, подтверждение регистрации отсутствует.
