@@ -11,7 +11,7 @@
 
 | Поле | Содержание | Состояние | Задача |
 |---|---|---|---|
-| 1 | Требования задачи 1 | Формулировка не получена | [#17](https://github.com/vafaevelshodbek-png/invest-premarket/issues/17) |
+| 1 | Общая формулировка задания | Условие получено, отдельный ответ не указан | [#17](https://github.com/vafaevelshodbek-png/invest-premarket/issues/17) |
 | 2 | Идея и область | Ответ не подготовлен | [#4](https://github.com/vafaevelshodbek-png/invest-premarket/issues/4) |
 | 3 | Основания выбора | Ответ не подготовлен | [#20](https://github.com/vafaevelshodbek-png/invest-premarket/issues/20) |
 | 4 | Основной сценарий | Ответ не подготовлен | [#21](https://github.com/vafaevelshodbek-png/invest-premarket/issues/21) |

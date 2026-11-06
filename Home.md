@@ -23,7 +23,7 @@
 
 - [Доска первого отбора](https://github.com/users/vafaevelshodbek-png/projects/1/views/2): только подготовка заявки.
 - [Roadmap](https://github.com/users/vafaevelshodbek-png/projects/1/views/3): сроки этапов без будущих задач разработки.
-- [#17](https://github.com/vafaevelshodbek-png/invest-premarket/issues/17): сверить форму, задачу 1 и ограничения полей.
+- [#17](https://github.com/vafaevelshodbek-png/invest-premarket/issues/17): сверить ограничения полей и порядок отправки.
 - [#1](https://github.com/vafaevelshodbek-png/invest-premarket/issues/1): проверить состав, доступы и контакты.
 - [#18](https://github.com/vafaevelshodbek-png/invest-premarket/issues/18): сформулировать кандидатов для заявки.
 
