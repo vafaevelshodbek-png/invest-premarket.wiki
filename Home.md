@@ -9,6 +9,7 @@
 
 ## Работа команды
 
+- [График первого этапа до 11 ноября](https://github.com/users/vafaevelshodbek-png/projects/1/views/7).
 - [Можно брать сейчас](https://github.com/users/vafaevelshodbek-png/projects/1/views/1): открытые задачи без незавершённых предшественников.
 - [Доска по статусам](https://github.com/users/vafaevelshodbek-png/projects/1/views/2).
 - [Работа по стримам](https://github.com/users/vafaevelshodbek-png/projects/1/views/6).
