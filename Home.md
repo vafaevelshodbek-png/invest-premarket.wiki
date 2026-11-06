@@ -1,25 +1,34 @@
-# Инвест. Премаркет — командное пространство
+# Инвест. Премаркет
 
-Здесь хранятся контекст, исследования, решения и результаты команды. Код находится в репозитории, работа — на доске Projects. Команда пока выбирает одну возможность применения AI; готовый продукт и результаты экспериментов не заявлены.
+## Рабочие ссылки
 
-| Куда перейти | Для чего |
+| Раздел | Что здесь хранится |
 |---|---|
-| [Репозиторий](https://github.com/vafaevelshodbek-png/invest-premarket) | Разработка и проверка изменений |
-| [Задачи и Roadmap](https://github.com/users/vafaevelshodbek-png/projects/1) | Кто что делает, статус, сроки |
-| [Хакатон и этапы](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Hackathon) | Требования, даты, официальные источники |
-| [Как работаем](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Team-work) | Роли, задачи, проверка, передача работы |
-| [Идея и MVP](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Product) | Пользователь, проблема, роль AI, границы решения |
-| [Варианты идей](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Ideas) | Сравнение направлений и гипотез |
-| [Исследование](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research) | Карта из 25 возможностей и первичные источники |
-| [Решения](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Decisions) | Что выбрали и почему |
-| [Техническое устройство](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Architecture) | Компоненты, данные, интерфейсы и запуск |
-| [Эксперименты](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Experiments) | Воспроизводимые проверки и результаты |
-| [Данные и материалы](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Data-and-assets) | Источники, версии, ссылки на файлы |
-| [Встречи и консультации](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Meetings) | Вопросы, ответы, действия |
-| [Демо и сдача](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Demo-and-submission) | Сквозной показ, отправленные версии |
+| [Доска задач](https://github.com/users/vafaevelshodbek-png/projects/1/views/2) | Задачи команды, исполнители, статусы и приоритеты |
+| [Roadmap](https://github.com/users/vafaevelshodbek-png/projects/1/views/3) | Сроки работ и контрольные этапы |
+| [Репозиторий](https://github.com/vafaevelshodbek-png/invest-premarket) | Код, настройки и шаблоны задач |
+| [Хакатон](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Hackathon) | Требования, даты и ссылки организаторов |
+| [Работа команды](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Team-work) | Порядок работы с задачами и проверки результатов |
+| [Идея и MVP](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Product) | Текущая концепция и состав продукта |
+| [Варианты идей](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Ideas) | Сравнение предложений и причины выбора |
+| [Исследование](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research) | 25 возможностей применения AI с источниками |
+| [Решения](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Decisions) | Принятые решения и их основания |
+| [Разработка](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Architecture) | Архитектура, интерфейсы и инструкция запуска |
+| [Эксперименты](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Experiments) | Методики, результаты и выводы проверок |
+| [Данные и материалы](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Data-and-assets) | Источники данных, версии и общие файлы |
+| [Встречи](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Meetings) | Вопросы экспертам, ответы и дальнейшие действия |
+| [Демо и сдача](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Demo-and-submission) | Сценарий показа и отправленные версии |
 
-**Начать работу:** прочитать этапы, открыть доску, выбрать задачу текущего этапа, назначить себя и определить результат. После обсуждения в Telegram записать принятое решение на соответствующей странице или в Issue.
+## Начало работы
 
-Wiki и репозиторий публичные по решению владельца. Приватные данные и ключи хранятся отдельно; в Wiki указываются безопасные ссылки и порядок получения доступа.
+1. Прочитайте требования текущего этапа и выберите задачу на доске.
+2. Назначьте исполнителя и договоритесь, по каким признакам команда примет результат.
+3. После проверки добавьте в задачу ссылку на результат, а принятые решения сохраните в Wiki.
 
-Дата начальной подготовки: 6 ноября 2026 года. Участники и роли будут зафиксированы после формирования команды.
+Обсуждения проходят в Telegram, поэтому в Wiki достаточно переносить договорённости, которые влияют на продукт, сроки или работу других участников.
+
+## Текущее состояние
+
+- Идея и стек пока не выбраны.
+- Исследование подготовлено 6 ноября 2026 года, пользовательский спрос ещё не проверен.
+- Репозиторий и Wiki публичные, доска Projects приватная.

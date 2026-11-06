@@ -1,1 +1,1 @@
-[Репозиторий](https://github.com/vafaevelshodbek-png/invest-premarket) · [Задачи и Roadmap](https://github.com/users/vafaevelshodbek-png/projects/1) · [Главная](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Home)
+[Задачи](https://github.com/users/vafaevelshodbek-png/projects/1/views/2) · [Roadmap](https://github.com/users/vafaevelshodbek-png/projects/1/views/3) · [Код](https://github.com/vafaevelshodbek-png/invest-premarket) · [Wiki](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Home)
