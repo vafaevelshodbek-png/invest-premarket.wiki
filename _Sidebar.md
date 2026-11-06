@@ -1,14 +1,14 @@
 ## Команда
 
-- [[Главная|Home]]
-- [[Хакатон и этапы|Hackathon]]
-- [[Как работаем|Team-work]]
-- [[Идея и MVP|Product]]
-- [[Варианты идей|Ideas]]
-- [[Исследование|Research]]
-- [[Решения|Decisions]]
-- [[Техническое устройство|Architecture]]
-- [[Эксперименты|Experiments]]
-- [[Данные и материалы|Data-and-assets]]
-- [[Встречи|Meetings]]
-- [[Демо и сдача|Demo-and-submission]]
+- [Главная](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Home)
+- [Хакатон и этапы](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Hackathon)
+- [Как работаем](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Team-work)
+- [Идея и MVP](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Product)
+- [Варианты идей](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Ideas)
+- [Исследование](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research)
+- [Решения](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Decisions)
+- [Техническое устройство](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Architecture)
+- [Эксперименты](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Experiments)
+- [Данные и материалы](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Data-and-assets)
+- [Встречи](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Meetings)
+- [Демо и сдача](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Demo-and-submission)

@@ -1,6 +1,6 @@
 # Идея и MVP
 
-Статус: идея еще не выбрана. Эта страница описывает согласованную текущую концепцию после решения команды; альтернативы остаются в [[реестре идей|Ideas]].
+Статус: идея еще не выбрана. Эта страница описывает согласованную текущую концепцию после решения команды; альтернативы остаются в [реестре идей](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Ideas).
 
 ## Паспорт концепции
 
@@ -20,4 +20,4 @@
 
 Выбрать один end-to-end сценарий: вход → получение данных → обработка → результат → проверка результата пользователем. Отдельно перечислить необходимые функции, отложенные возможности и известные ограничения. Подтвержденные свойства отделить от целей пилота.
 
-Технические решения фиксируются в [[Architecture]], причины выбора — в [[Decisions]], результаты проверок — в [[Experiments]].
+Технические решения фиксируются в [Architecture](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Architecture), причины выбора — в [Decisions](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Decisions), результаты проверок — в [Experiments](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Experiments).

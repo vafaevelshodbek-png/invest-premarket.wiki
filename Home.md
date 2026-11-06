@@ -6,17 +6,17 @@
 |---|---|
 | [Репозиторий](https://github.com/vafaevelshodbek-png/invest-premarket) | Разработка и проверка изменений |
 | [Задачи и Roadmap](https://github.com/users/vafaevelshodbek-png/projects/1) | Кто что делает, статус, сроки |
-| [[Хакатон и этапы|Hackathon]] | Требования, даты, официальные источники |
-| [[Как работаем|Team-work]] | Роли, задачи, проверка, передача работы |
-| [[Идея и MVP|Product]] | Пользователь, проблема, роль AI, границы решения |
-| [[Варианты идей|Ideas]] | Сравнение направлений и гипотез |
-| [[Исследование|Research]] | Карта из 25 возможностей и первичные источники |
-| [[Решения|Decisions]] | Что выбрали и почему |
-| [[Техническое устройство|Architecture]] | Компоненты, данные, интерфейсы и запуск |
-| [[Эксперименты|Experiments]] | Воспроизводимые проверки и результаты |
-| [[Данные и материалы|Data-and-assets]] | Источники, версии, ссылки на файлы |
-| [[Встречи и консультации|Meetings]] | Вопросы, ответы, действия |
-| [[Демо и сдача|Demo-and-submission]] | Сквозной показ, отправленные версии |
+| [Хакатон и этапы](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Hackathon) | Требования, даты, официальные источники |
+| [Как работаем](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Team-work) | Роли, задачи, проверка, передача работы |
+| [Идея и MVP](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Product) | Пользователь, проблема, роль AI, границы решения |
+| [Варианты идей](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Ideas) | Сравнение направлений и гипотез |
+| [Исследование](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research) | Карта из 25 возможностей и первичные источники |
+| [Решения](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Decisions) | Что выбрали и почему |
+| [Техническое устройство](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Architecture) | Компоненты, данные, интерфейсы и запуск |
+| [Эксперименты](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Experiments) | Воспроизводимые проверки и результаты |
+| [Данные и материалы](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Data-and-assets) | Источники, версии, ссылки на файлы |
+| [Встречи и консультации](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Meetings) | Вопросы, ответы, действия |
+| [Демо и сдача](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Demo-and-submission) | Сквозной показ, отправленные версии |
 
 **Начать работу:** прочитать этапы, открыть доску, выбрать задачу текущего этапа, назначить себя и определить результат. После обсуждения в Telegram записать принятое решение на соответствующей странице или в Issue.
 
