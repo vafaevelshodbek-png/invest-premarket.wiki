@@ -2,7 +2,7 @@
 
 ## Выполненные работы
 
-Подготовлена [карта инвестиционной деятельности](https://github.com/vafaevelshodbek-png/invest-premarket/blob/d63ec16135737564ca39017c2b8d1af82a9674ed/docs/research/investment-processes/README.md): формы вложений, работа участников и области поиска идеи. Редакция находится [на проверке](https://github.com/vafaevelshodbek-png/invest-premarket/pull/39), исходное исследование сохранено во вложенном архиве.
+Подготовлена [карта инвестиционной деятельности](https://github.com/vafaevelshodbek-png/invest-premarket/blob/docs/investment-map-readable/docs/research/investment-processes/README.md): формы вложений, работа участников и области поиска идеи. Редакция находится [на проверке](https://github.com/vafaevelshodbek-png/invest-premarket/pull/40), исходное исследование сохранено во вложенном архиве.
 
 Пользовательские затруднения, спрос и ценность выбранного решения пока не подтверждены.
 
