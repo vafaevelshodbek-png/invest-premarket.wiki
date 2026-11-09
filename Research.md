@@ -11,7 +11,7 @@
 
 ## На проверке
 
-[Разбор возможностей API, MCP и ограничений среды](https://github.com/vafaevelshodbek-png/invest-premarket/blob/docs/api-research-audit-20261109/docs/research/invest-api/README.md) вынесен из описания [№30](https://github.com/vafaevelshodbek-png/invest-premarket/issues/30) в репозиторий. [Полный справочник](https://github.com/vafaevelshodbek-png/invest-premarket/blob/docs/api-research-audit-20261109/docs/research/invest-api/reference.md) и [аудит с исправлениями](https://github.com/vafaevelshodbek-png/invest-premarket/blob/docs/api-research-audit-20261109/docs/research/invest-api/maintenance/audit.md) находятся на проверке в [PR №43](https://github.com/vafaevelshodbek-png/invest-premarket/pull/43). Ссылки ведут на ветку PR. Исходное решение сохранено в служебном архиве. Работоспособность API и доступ конкретного аккаунта этим разбором не подтверждены.
+[Разбор возможностей API, MCP и ограничений среды](https://github.com/vafaevelshodbek-png/invest-premarket/blob/docs/api-research-audit-20261109/docs/research/invest-api/README.md) вынесен из описания [№30](https://github.com/vafaevelshodbek-png/invest-premarket/issues/30) в репозиторий. [Полный справочник](https://github.com/vafaevelshodbek-png/invest-premarket/blob/docs/api-research-audit-20261109/docs/research/invest-api/reference.md) находится на проверке в [PR №43](https://github.com/vafaevelshodbek-png/invest-premarket/pull/43). Ссылки ведут на ветку PR. Работоспособность API и доступ конкретного аккаунта этим разбором не подтверждены.
 
 ## Запланированные исследования
 
