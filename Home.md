@@ -5,8 +5,8 @@
 - Первый отбор SIGNAL IN, заявка до 11 ноября 2026 года включительно.
 - Команда: два участника с бизнес-финансовым профилем и два с ML-техническим.
 - Идея ещё не выбрана, продуктовые решения пока не приняты.
-- Приняты карта инвестиционной деятельности и исследование участников. [Результаты и подробности](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research).
-- Документальный разбор API и MCP находится на проверке в [№30](https://github.com/vafaevelshodbek-png/invest-premarket/issues/30). Подтверждённые пользовательские затруднения и результаты экспериментов пока не получены.
+- Приняты карта инвестиционной деятельности, исследование участников и документальный разбор API и MCP. [Результаты и подробности](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research).
+- Подтверждённые пользовательские затруднения и результаты экспериментов пока не получены.
 
 ## Работа команды
 
@@ -28,7 +28,7 @@
 
 ## Исследования и текущие задачи
 
-- [Карта инвестиционной деятельности и исследование участников](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research): принятые материалы и разбор на проверке.
+- [Карта инвестиционной деятельности, участники, API и MCP](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research): принятые материалы.
 - [Разобрать текущие способы решения и затруднения](https://github.com/vafaevelshodbek-png/invest-premarket/issues/32).
 - [Сопоставить форматы с рабочими ситуациями](https://github.com/vafaevelshodbek-png/invest-premarket/issues/33).
 - [Согласовать участие, распределение работы и контакты](https://github.com/vafaevelshodbek-png/invest-premarket/issues/1).
