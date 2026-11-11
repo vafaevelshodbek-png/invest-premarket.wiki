@@ -2,9 +2,9 @@
 
 ## Текущее состояние
 
-- Идея не выбрана.
-- Приняты [карта инвестиционной деятельности, исследование участников и разбор API и MCP](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research). Подтверждённая ценность и результаты экспериментов пока отсутствуют.
-- Заявка ещё не подготовлена и не отправлена, первый отбор не пройден.
+- Идея не выбрана. Кандидаты A и B проработаны в [PR №49](https://github.com/vafaevelshodbek-png/invest-premarket/pull/49) и [PR №50](https://github.com/vafaevelshodbek-png/invest-premarket/pull/50), выбор ждёт подтверждения в [№2](https://github.com/vafaevelshodbek-png/invest-premarket/issues/2).
+- Приняты [исследования](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research): карта деятельности, участники, API и MCP, текущие способы и аналоги, форматы продукта, кандидаты, проверка данных и роли AI. Подтверждённая ценность и результаты экспериментов пока отсутствуют.
+- Черновики ответов для A и B готовы в PR, заявка не отправлена.
 
 ## Работы, из которых складываются ответы
 
