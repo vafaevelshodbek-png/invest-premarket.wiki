@@ -2,7 +2,7 @@
 
 ## Наш этап
 
-- Первый отбор SIGNAL IN, заявка до 11 ноября 2026 года включительно.
+- Первый отбор SIGNAL IN, заявка до 18 ноября 2026 года. Рабочий срок команды 15 ноября.
 - Команда: два участника с бизнес-финансовым профилем и два с ML-техническим.
 - Идея ещё не выбрана, продуктовые решения пока не приняты.
 - Приняты карта инвестиционной деятельности, исследование участников и документальный разбор API и MCP. [Результаты и подробности](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research).
@@ -10,7 +10,7 @@
 
 ## Работа команды
 
-- [График первого этапа до 11 ноября](https://github.com/users/vafaevelshodbek-png/projects/1/views/7).
+- [График первого этапа](https://github.com/users/vafaevelshodbek-png/projects/1/views/7).
 - [Можно брать сейчас](https://github.com/users/vafaevelshodbek-png/projects/1/views/1): открытые задачи без незавершённых предшественников.
 - [Доска по статусам](https://github.com/users/vafaevelshodbek-png/projects/1/views/2).
 - [Работа по стримам](https://github.com/users/vafaevelshodbek-png/projects/1/views/6).
