@@ -1,29 +1,17 @@
 # Идеи
 
-Предложения от 11 ноября 2026 года, подготовленные AI-ассистентом по запросу участника команды. **Выбор не сделан**, его подтверждает команда в [№2](https://github.com/vafaevelshodbek-png/invest-premarket/issues/2). Основания: [исследование соответствия хакатону](https://github.com/vafaevelshodbek-png/invest-premarket/blob/docs/hackathon-fit-research/docs/research/hackathon-fit/README.md), [PR №51](https://github.com/vafaevelshodbek-png/invest-premarket/pull/51).
+Выбор команды пока не зафиксирован в [№2](https://github.com/vafaevelshodbek-png/invest-premarket/issues/2). Здесь собраны предложения, которые нужно сопоставить по задаче пользователя, данным, обычной альтернативе и проверяемому вкладу AI.
 
-## Основная
+| Материал | Содержание | Статус |
+|---|---|---|
+| [Десять клиентских кандидатов](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/candidates-summary.md) | К3, К5, К7–К14 с полными карточками | Текущий набор исследования №18, PR №57 |
+| [Проверки данных и роли AI](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/candidate-checks-summary.md) | Условия по каждому кандидату, обычные альтернативы, расходы | Документальные результаты №19 и №22, PR №58 и №59 |
+| [Соответствие хакатону](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/hackathon-fit/README.md) | Ориентиры организаторов, существующие функции, предложения автора | Принятый документ, PR №51. Оценки не являются решением команды |
+| [Итерация З](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/ideas.md) | 18 идей с авторской оценкой и предложение «Второе мнение перед сделкой» | Опубликованное предложение, PR №54. Нумерация отличается от К3–К14 |
+| [Исходный roadmap](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/roadmap.md) | Гипотеза календаря решений по облигациям и план проверки | Рабочее предложение от 12 ноября |
 
-**Второе мнение перед сделкой.** Перед тем как клиент подтвердит заявку через MCP, агент проверяет её в его контексте:
-- события и особенности облигации: оферта, амортизация, плавающий купон, субординация, риск дефолта.
-- признаки разгона бумаги: аномальный объём и цена, сделки инсайдеров, а если клиент пришёл с постом из Telegram или Пульса, проверка утверждений из поста по данным.
-- ближайшая отчётность эмитента и изменения в ней.
-- концентрация портфеля и налоговые последствия продажи.
+[Общий раздел поиска продукта](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/README.md) показывает соответствия и различия наборов. У предлагаемой итерации З есть [концепция](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/concept.md) и [черновик заявки](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/application.md). Они не заменяют подтверждённый выбор, пользовательские исследования или работающую интеграцию.
 
-Агент объясняет простыми словами, решение остаётся за клиентом.
+Отсутствие MCP и наличие аналога сами по себе здесь не названы доказанными основаниями недопуска на SIGNAL IN. Требования определяет [исходная форма](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Hackathon#требования-первого-отбора). Правовой статус персонализированных выводов и применимые условия обработки данных ещё требуют проверки.
 
-Почему: проверки сделки перед подтверждением в найденных продуктах нет, шаг подтверждения в MCP обязателен, данные есть в T-Invest API, ценность для Т-Банка в снижении убытков и жалоб клиентов. Номинация: AI-агент.
-
-## Запасные для очного этапа
-
-- **Помощник по событиям облигаций.** Объясняет экономику оферты, амортизации и конвертации для позиции клиента и готовит действие. Напоминания уже есть в приложении, поэтому новизна только в объяснении и подготовке.
-- **Объяснимый робот для автоследования.** Стратегия публикует сигналы в автоследование Т-Инвестиций, объясняет каждую сделку и показывает доходность после издержек. Номинация: AI-торговый робот.
-
-## Отклонены
-
-| Идея | Причина |
-|---|---|
-| Сторож портфеля, сводки, алерты | Т-Банк сам показал эти сценарии в статье про MCP, у Robinhood есть сводки по портфелю |
-| Портфель под цель | Требует аккредитации робо-эдвайзинга, у Т-Банка свой робо-эдвайзер |
-| Стратегия словами в робота | Есть ZipLime у Финама |
-| [Кандидаты A и B](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/candidates-summary.md) | Не используют инфраструктуру Т-Банка и MCP. Технические наработки A переносятся в разбор отчётности внутри основной идеи |
+Прежние A/B и их [исторические проверки](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/candidate-checks-summary.md#history) сохранены для прослеживаемости. Новые кандидаты не наследуют их выводы.

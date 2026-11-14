@@ -1,17 +1,14 @@
 # Материалы команды
 
-## Рабочее пространство
+| Материал | Где находится |
+|---|---|
+| Исследования и исходные основания | [Каталог](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/README.md), [исследования в Wiki](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research) |
+| Предложения продукта и их связь | [Поиск продукта](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/README.md) |
+| Концепция, предполагаемая система и план проверки итерации З | [Индекс итерации](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/README.md) |
+| Черновик ответов формы | [Заявка итерации З](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/application.md), [состояние ответов](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Product) |
+| Рабочие задачи | [GitHub Project](https://github.com/users/vafaevelshodbek-png/projects/1) |
 
-- [Можно брать](https://github.com/users/vafaevelshodbek-png/projects/1/views/1)
-- [Работа по стримам](https://github.com/users/vafaevelshodbek-png/projects/1/views/6)
-- [Доска по статусам](https://github.com/users/vafaevelshodbek-png/projects/1/views/2)
-- [Roadmap сроков](https://github.com/users/vafaevelshodbek-png/projects/1/views/3)
-- [Репозиторий](https://github.com/vafaevelshodbek-png/invest-premarket)
-- [Продукт и заявка](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Product)
-
-## Результаты
-
-Подготовлены план работ, карточки задач, карта инвестиционной деятельности, исследование участников и документальный разбор API и MCP. [Каталог результатов](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research) содержит ссылки на принятые материалы. Ответы формы, расчёты и прототипы пока не подготовлены.
+Исходные документы хранятся в репозитории, Wiki связывает их с задачами и текущим состоянием. Публикация концепции не означает, что создан прототип или подтверждена полезность.
 
 ## Отправленные версии
 

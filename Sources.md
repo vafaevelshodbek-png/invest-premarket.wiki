@@ -1,6 +1,6 @@
 # Источники
 
-Стартовые ссылки для запланированных задач. Их наличие не означает, что команда уже провела исследование или подтвердила ценность идеи.
+Ниже общие внешние ссылки. Источники, даты и границы выводов приведены рядом с каждым результатом в [каталоге исследований](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/README.md). Наличие публикации не подтверждает спрос или преимущество продукта.
 
 ## Хакатон
 
@@ -24,3 +24,12 @@
 - [Bloomberg ASKB](https://professional.bloomberg.com/products/bloomberg-terminal/ai/askb/)
 - [Aladdin Copilot](https://www.blackrock.com/aladdin/platforms/products/aladdin-copilot)
 - [Morgan Stanley Debrief](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch/)
+
+## Источники принятых исследований
+
+- [Аналоги и текущие способы](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/current-methods-sources.md).
+- [Форматы продукта](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/product-formats-sources.md).
+- [Десять кандидатов](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/candidate-sources.md).
+- [Данные и пример X5](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/candidate-data-sources.md).
+- [Работа AI и тарифы](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/candidate-ai-sources.md).
+- [Соответствие хакатону](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/hackathon-fit/README.md#sources).
