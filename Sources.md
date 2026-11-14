@@ -25,6 +25,10 @@
 - [Aladdin Copilot](https://www.blackrock.com/aladdin/platforms/products/aladdin-copilot)
 - [Morgan Stanley Debrief](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch/)
 
+## Источники материала на проверке
+
+[Частные инвесторы: метод и реестр 51 источника](https://github.com/vafaevelshodbek-png/invest-premarket/blob/docs/retail-investors-cjm-20261115/docs/research/investment-processes/retail-investors-sources.md), [PR интеграции](https://github.com/vafaevelshodbek-png/invest-premarket/pull/61). Срез публикаций на 14 ноября 2026 года. Даты чтения и ограничения доступа перенесены из исходного исследования, они не означают повторную проверку всех внешних публикаций при интеграции.
+
 ## Источники принятых исследований
 
 - [Аналоги и текущие способы](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/current-methods-sources.md).
