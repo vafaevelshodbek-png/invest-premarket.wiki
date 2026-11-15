@@ -2,11 +2,11 @@
 
 ## Наш этап
 
-- Первый отбор SIGNAL IN, заявка до 18 ноября 2026 года. Рабочий срок команды 15 ноября.
-- Команда: два участника с бизнес-финансовым профилем и два с ML-техническим.
-- Идея ещё не выбрана, продуктовые решения пока не приняты.
-- Опубликованы карта деятельности, рабочие ситуации, API/MCP, аналоги, форматы и [94 инициативы применения ИИ](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/ai-investment-products/README.md). [Каталог исследований](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research). Прежний набор кандидатов снят.
-- Подтверждённые пользовательские затруднения и результаты экспериментов пока не получены.
+Первый отбор SIGNAL IN, заявка до 18 ноября 2026 года. Рабочий срок команды 15 ноября. В команде два участника с бизнес-финансовым профилем и два с ML-техническим.
+
+Текущее исследование объединяет 55 клиентских задач, включая все 50 сценариев исходного CJM: [путь клиента](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/retail-investors-summary.md) и [55 клиентских задач по этапам](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/retail-investors-cjm.md). Путь охватывает начало отношений, доступ и пополнение, выбор и сделку, сопровождение, налоги, выход и возвращение. Его дополняют [исследование ИИ-продуктов](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/ai-investment-products/README.md) и [возможности API и MCP](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/invest-api/README.md).
+
+Продукт ещё не выбран. Прежний набор кандидатов снят, ранние продуктовые предложения перенесены в [архив](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/archive/product-proposals-2026-11-15/README.md). Подтверждённый спрос и результаты экспериментов пока не получены.
 
 ## Работа команды
 
@@ -26,14 +26,13 @@
 
 Пятый стрим объединяет совместные действия, а не предполагает пятого участника. Профиль показывает нужную компетенцию, текущие исполнители и статусы указаны в карточках.
 
-## Исследования и текущая работа
+## Что читать дальше
 
-- [Каталог исследований](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research): принятые версии и ограничения выводов.
-- [Идеи](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Ideas): основания для нового выбора и отдельные продуктовые предложения.
-- [Продукт и заявка](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Product): черновик итерации З и незавершённые решения.
-- [Выбрать одну идею](https://github.com/vafaevelshodbek-png/invest-premarket/issues/2), затем согласовать ответы и провести [перекрёстную проверку](https://github.com/vafaevelshodbek-png/invest-premarket/issues/28).
+1. [Исследования](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research): текущие результаты и история их появления с 8 по 15 ноября.
+2. [Идеи](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Ideas): основания для нового набора вариантов.
+3. [Продукт и заявка](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Product): незавершённый выбор и работы по ответам формы.
 
-Публикация итерации З не завершает выбор, интервью, подключение MCP или отправку заявки.
+Выбор одной идеи фиксируется в [задаче выбора](https://github.com/vafaevelshodbek-png/invest-premarket/issues/2), затем команда собирает ответы и проводит [перекрёстную проверку](https://github.com/vafaevelshodbek-png/invest-premarket/issues/28).
 
 ## Разделы Wiki
 

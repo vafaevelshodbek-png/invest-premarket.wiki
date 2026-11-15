@@ -1,19 +1,15 @@
 # Идеи
 
-Выбор команды пока не зафиксирован в [№2](https://github.com/vafaevelshodbek-png/invest-premarket/issues/2). Прежний набор из десяти кандидатов снят по указанию пользователя 15 ноября 2026 года. Новый набор готовится в [№18](https://github.com/vafaevelshodbek-png/invest-premarket/issues/18).
+Продукт пока не выбран. Прежний набор десяти кандидатов снят 15 ноября 2026 года. Новый набор формируется в [задаче поиска вариантов](https://github.com/vafaevelshodbek-png/invest-premarket/issues/18), решение команды фиксируется в [задаче выбора](https://github.com/vafaevelshodbek-png/invest-premarket/issues/2).
 
 ## Основания для нового выбора
 
-- [ИИ в инвестиционных продуктах](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/ai-investment-products/README.md): 94 инициативы, реальные функции и условия доступа.
-- [Россия](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/ai-investment-products/russia.md), [терминалы](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/ai-investment-products/terminals.md), [фонды](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/ai-investment-products/funds.md).
-- [CJM частного инвестора](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/retail-investors-summary.md), [текущие способы](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/current-methods-summary.md), [форматы](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/product-formats-summary.md).
+1. [Путь частного инвестора](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/retail-investors-summary.md) и [55 клиентских задач по этапам](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/retail-investors-cjm.md): работа человека, текущие способы, затруднения и возможная автоматизация.
+2. [ИИ в инвестиционных продуктах](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/ai-investment-products/README.md): 94 инициативы, функции, ограничения и доступность.
+3. [API и MCP](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/invest-api/README.md): данные, действия, права и ограничения интеграции.
 
-## Отдельные предложения
+Для новых вариантов предстоит сопоставить ценность, отличие от существующих решений, данные и необходимость ИИ. Документальное описание возможности не подтверждает спрос или готовность человека делегировать решение.
 
-| Материал | Содержание | Статус |
-|---|---|---|
-| [Итерация З](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/README.md) | 18 авторских идей, концепция и черновик заявки | Опубликованное предложение. Выбор и испытания не завершены |
-| [Исходный roadmap](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/roadmap.md) | Гипотеза календаря решений по облигациям | Рабочее предложение от 12 ноября |
-| [Соответствие хакатону](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/hackathon-fit/README.md) | Ориентиры организаторов и сравнение предложений | Документальные основания, не решение команды |
+## Ранние предложения
 
-[Общий раздел поиска продукта](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/README.md) связывает материалы. Каталог существующих продуктов не заменяет новый набор вариантов. Данные и необходимость AI для них проверяются в №19 и №22, прежде чем команда примет решение.
+[Архив продуктовых предложений от 12–14 ноября](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/archive/product-proposals-2026-11-15/README.md) содержит прежний roadmap, авторские идеи, концепцию и черновик ответов. Они сохранены для истории и не являются действующим набором вариантов или выбранной заявкой.
