@@ -25,15 +25,16 @@
 - [Aladdin Copilot](https://www.blackrock.com/aladdin/platforms/products/aladdin-copilot)
 - [Morgan Stanley Debrief](https://www.morganstanley.com/press-releases/ai-at-morgan-stanley-debrief-launch/)
 
-## Источники материала на проверке
+## Источники CJM
 
-[Частные инвесторы: метод и реестр 51 источника](https://github.com/vafaevelshodbek-png/invest-premarket/blob/docs/retail-investors-cjm-20261115/docs/research/investment-processes/retail-investors-sources.md), [PR интеграции](https://github.com/vafaevelshodbek-png/invest-premarket/pull/61). Срез публикаций на 14 ноября 2026 года. Даты чтения и ограничения доступа перенесены из исходного исследования, они не означают повторную проверку всех внешних публикаций при интеграции.
+[Частные инвесторы: метод и реестр 51 источника](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/retail-investors-sources.md), [PR интеграции](https://github.com/vafaevelshodbek-png/invest-premarket/pull/61). Срез публикаций на 14 ноября 2026 года. Даты чтения и ограничения доступа перенесены из исходного исследования, они не означают повторную проверку всех внешних публикаций при интеграции.
 
 ## Источники принятых исследований
 
 - [Аналоги и текущие способы](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/current-methods-sources.md).
 - [Форматы продукта](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/product-formats-sources.md).
-- [Десять кандидатов](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/candidate-sources.md).
-- [Данные и пример X5](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/candidate-data-sources.md).
-- [Работа AI и тарифы](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/candidate-ai-sources.md).
 - [Соответствие хакатону](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/hackathon-fit/README.md#sources).
+
+## ИИ в инвестиционных продуктах
+
+[Реестр 241 источника](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/ai-investment-products/sources.md), [основные результаты](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/ai-investment-products/README.md), срез на 15 ноября 2026 года. В карточках продуктов указаны ссылки, дата запуска, доступ и границы раскрытия моделей.

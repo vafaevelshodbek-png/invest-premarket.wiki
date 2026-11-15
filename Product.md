@@ -2,7 +2,7 @@
 
 ## Текущее состояние
 
-- Идея не выбрана. Текущие [десять кандидатов](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/candidates-summary.md) и их [данные и роль AI](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/investment-processes/candidate-checks-summary.md) переданы для решения в [№2](https://github.com/vafaevelshodbek-png/invest-premarket/issues/2).
+- Идея не выбрана. Прежний набор кандидатов снят. [Новые варианты](https://github.com/vafaevelshodbek-png/invest-premarket/issues/18) готовятся на основе [существующих ИИ-продуктов](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/research/ai-investment-products/README.md) и CJM, выбор остаётся в [№2](https://github.com/vafaevelshodbek-png/invest-premarket/issues/2).
 - [Итерация З](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/README.md), PR №54, содержит отдельное предложение «Второе мнение перед сделкой» и [черновик ответов](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/application.md). Документы опубликованы, выбранный командой продукт ими не объявляется.
 - [Исследования](https://github.com/vafaevelshodbek-png/invest-premarket/wiki/Research) приняты как документальные основания. Подтверждённая пользовательская ценность, результаты экспериментов и доступ конкретного аккаунта к MCP пока отсутствуют.
 - Перекрёстная проверка людьми и отправка заявки не завершены. Прежние PR №49 и №50 по A/B закрыты без merge и не являются текущей заявкой.
@@ -11,7 +11,7 @@
 
 | Часть заявки | Материал | Что ещё требуется |
 |---|---|---|
-| Идея и основания, поля 2–3 | [Концепция](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/concept.md#product), [основания](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/concept.md#grounds) | Сопоставить с текущими кандидатами и подтвердить выбор |
+| Идея и основания, поля 2–3 | [Концепция](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/concept.md#product), [основания](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/concept.md#grounds) | Сопоставить с действующими продуктами и подтвердить выбор |
 | Сценарий и работа AI, поля 4–5 | [Границы и шаги](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/concept.md#passport) | Согласовать один сценарий и проверить вклад LLM |
 | Подходы, система и данные, поля 6–8 | [Система](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/system.md) | Проверить выбранные источники, доступ, обработку и нагрузку |
 | Эксперимент и риски, поля 9–10 | [План проверки](https://github.com/vafaevelshodbek-png/invest-premarket/blob/main/docs/product-discovery/iterations/2026-11-14-z/evaluation.md) | Подготовить набор, эталоны и согласовать порог |
